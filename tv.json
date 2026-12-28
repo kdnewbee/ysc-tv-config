@@ -84,5 +84,6 @@
       "timeout": 12
     }
   ],
-  "parses": []
+  "parses": [],
+  "danmaku": "https://uzdm.616222.xyz/danmaku?name={name}&episode={episode}"
 }
