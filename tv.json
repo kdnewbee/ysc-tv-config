@@ -1,0 +1,88 @@
+{
+  "sites": [
+    {
+      "key": "vod_ry",
+      "name": "如意｜直连",
+      "type": 1,
+      "api": "https://cj.rycjapi.com/api.php/provide/vod/from/rym3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "动作片",
+        "喜剧片",
+        "科幻片",
+        "剧情片",
+        "爱情片",
+        "战争片",
+        "恐怖片",
+        "记录片",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "短剧"
+      ]
+    },
+    {
+      "key": "vod_dy",
+      "name": "电影天堂｜直连",
+      "type": 1,
+      "api": "https://api.dyttcj.com/api.php/provide/vod/from/dyttm3u8/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0,
+      "categories": [
+        "国产剧",
+        "香港剧",
+        "台湾剧",
+        "欧美剧",
+        "韩国剧",
+        "日本剧",
+        "海外剧",
+        "泰国剧",
+        "动作片",
+        "喜剧片",
+        "科幻片",
+        "剧情片",
+        "爱情片",
+        "战争片",
+        "恐怖片",
+        "记录片",
+        "大陆综艺",
+        "港台综艺",
+        "日韩综艺",
+        "欧美综艺",
+        "国产动漫",
+        "日韩动漫",
+        "欧美动漫",
+        "港台动漫",
+        "海外动漫",
+        "短剧"
+      ]
+    }
+  ],
+  "lives": [
+    {
+      "name": "精选直播",
+      "type": 0,
+      "url": "https://raw.githubusercontent.com/kdnewbee/ysc-tv-config/main/live.txt",
+      "ua": "okhttp/4.12.0",
+      "timeout": 12
+    }
+  ],
+  "parses": []
+}
